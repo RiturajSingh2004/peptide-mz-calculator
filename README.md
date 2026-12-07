@@ -182,3 +182,7 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 ---
 
 *Developed for OpenMS as part of Google Summer of Code*
+
+## System Architecture
+
+![System Architecture](system_architecture_diagram.png)
